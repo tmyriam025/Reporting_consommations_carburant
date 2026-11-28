@@ -1,8 +1,9 @@
 # Automatisation du reporting mensuel des consommations de carburant
 
-[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VOTRE-PSEUDO/reporting-carburant-ia/blob/main/Reporting_consommations_carburant.ipynb)
+[![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tmyriam025/Reporting_consommations_carburant/blob/main/Reporting_consommations_carburant.ipynb)
 
 Projet de groupe du cours **IA & Automatisation**, en spécialisation contrôle de gestion.
+Équipe : Myriam TOURE, Kabeya KOUAME, Nouha FILALI, Cédric GNAGA, Fatoumata CANTE.
 Contexte : alternance en contrôle de gestion à la SNCF, sur le suivi des consommations de carburant.
 
 > ⚠️ Toutes les données de ce dépôt sont **fictives**. Elles ont été générées pour le projet et ne contiennent aucune donnée réelle de la SNCF.
@@ -108,4 +109,8 @@ Un assistant IA (Claude) a aidé à concevoir le code et la documentation. L'éq
 
 ## Équipe
 
-*À compléter : noms des membres du groupe, formation, année.*
+- Myriam TOURE
+- Kabeya KOUAME
+- Nouha FILALI
+- Cédric GNAGA
+- Fatoumata CANTE
